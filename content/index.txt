@@ -1,0 +1,22 @@
+ \x1b[38;5;223m▄▄    ▄▄  ▄▄▄  ▄▄▄  ▄▄▄▄▄▄▄▄ \x1b[0m
+ \x1b[38;5;223m██    ██  ███  ███  ██▀▀▀▀▀▀ \x1b[0m
+ \x1b[38;5;223m██    ██  ████████  ██        _   _        __  __                                   _____     _   *\x1b[0m
+ \x1b[38;5;223m██    ██  ██ ██ ██  ███████  | | | |_ __  |  \/  | __ _ _ __ ___  _ __ ___   __ _  |  ___|_ _| |_ \x1b[0m
+ \x1b[38;5;223m██    ██  ██ ▀▀ ██  ██       | | | | '__| | |\/| |/ _` | '_ ` _ \| '_ ` _ \ / _` | | |_ / _` | __|\x1b[0m
+ \x1b[38;5;223m▀██▄▄██▀  ██    ██  ██       | |_| | |    | |  | | (_| | | | | | | | | | | | (_| | |  _| (_| | |_ \x1b[0m
+ \x1b[38;5;223m  ▀▀▀▀    ▀▀    ▀▀  ▀▀        \___/|_|    |_|  |_|\__,_|_| |_| |_|_| |_| |_|\__,_| |_|  \__,_|\__|\x1b[0m
+ \x1b[38;5;196m▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄\x1b[0m   \x1b[38;5;14;48;5;0mSource: https://github.com/Purse123\x1b[0m
+ \x1b[38;5;214m▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀\x1b[0m
+  
+\x1b[38;5;223m ┌─Socials───┬─────────────────────────────────────────────┐ ┌─About──────────────────┐\x1b[0m
+ \x1b[38;5;223m│ \x1b[0m \x1b[38;5;87mYoutube\x1b[0m \x1b[38;5;223m │\x1b[0m \x1b[38;5;87mhttps://www.youtube.com/@pierceneupane8056\x1b[0m \x1b[38;5;223m │ \x1b[0m\x1b[38;5;223m│\x1b[0m \x1b[38;5;87mI am just a\x1b[0m \x1b[38;5;196mDinosaur\x1b[0m   \x1b[38;5;223m│\x1b[0m
+ \x1b[38;5;223m│ \x1b[0m \x1b[38;5;87mGithub\x1b[0m  \x1b[38;5;223m │\x1b[0m \x1b[38;5;87mhttps://www.github.com/Purse123\x1b[0m            \x1b[38;5;223m │ \x1b[0m\x1b[38;5;223m│\x1b[0m \x1b[38;5;87mLike anyother who\x1b[0m      \x1b[38;5;223m│ \x1b[0m
+\x1b[38;5;223m └───────────┴─────────────────────────────────────────────┘ │\x1b[0m \x1b[38;5;87mtravel in \x1b[38;5;196mTractor\x1b[0m\x1b[0m      \x1b[38;5;223m│\x1b[0m
+\x1b[38;5;223m                                                             └────────────────────────┘\x1b[0m
+\x1b[38;5;223m Help\x1b[0m
+ \x1b[38;5;120m$ curl\x1b[0m \x1b[38;5;223mlocalhost:3000\x1b[0m                                \x1b[38;5;87mGet this page\x1b[0m
+ \x1b[38;5;120m$ curl\x1b[0m \x1b[38;5;223m-s http://localhost:3000/sound.wav | aplay\x1b[0m    \x1b[38;5;87mNeed to add\x1b[0m
+
+ \x1b[38;5;120;48;5;16mBy        : Pierce Neupane\x1b[0m
+ \x1b[38;5;120;48;5;16mAscii Art : toilet and figlet \x1b[0m
+ \x1b[38;5;120;48;5;16mColor code: https://en.wikipedia.org/wiki/ANSI_escape_code#8-bit \x1b[0m
