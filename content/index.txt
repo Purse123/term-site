@@ -14,7 +14,7 @@
 \x1b[38;5;223m └───────────┴─────────────────────────────────────────────┘ │\x1b[0m \x1b[38;5;87mtravel in \x1b[38;5;196mTractor\x1b[0m\x1b[0m      \x1b[38;5;223m│\x1b[0m
 \x1b[38;5;223m                                                             └────────────────────────┘\x1b[0m
 \x1b[38;5;223m Help\x1b[0m
- \x1b[38;5;120m$ curl\x1b[0m \x1b[38;5;223mlocalhost:3000\x1b[0m                                \x1b[38;5;87mGet this page\x1b[0m
+ \x1b[38;5;120m$ curl\x1b[0m \x1b[38;5;223mhttps://term-site.onrender.com/\x1b[0m               \x1b[38;5;87mGet this page\x1b[0m
  \x1b[38;5;120m$ curl\x1b[0m \x1b[38;5;223m-s http://localhost:3000/sound.wav | aplay\x1b[0m    \x1b[38;5;87mNeed to add\x1b[0m
 
  \x1b[38;5;120;48;5;16mBy        : Pierce Neupane\x1b[0m
